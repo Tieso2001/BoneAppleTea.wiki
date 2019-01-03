@@ -1,1 +1,0 @@
-Corn is a plant that can be farmed by planting Corn Kernels in farmland. When fully grown, a Corn Plant drops Corn and Corn Kernels. A Corn Plant has eight growth stages and grows overtime or can be grown with bonemeal.
