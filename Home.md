@@ -1,1 +1,1 @@
-Welcome to the AwesomeFarmMod wiki!
+Welcome to the Bone Apple Tea wiki!
