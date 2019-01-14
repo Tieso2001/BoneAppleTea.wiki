@@ -3,8 +3,9 @@
 ***
 
 ## Crafting
-### Shapeless
+### Corn kernels
 ![Crafting: Corn Kernels](https://user-images.githubusercontent.com/40143664/51091819-4a40c900-1790-11e9-9b84-171bfab19e51.png)
 
-### Smelting
+## Cooking
+### Corn on the Cob
 ![Smelting: Corn on the Cob](https://user-images.githubusercontent.com/40143664/51091871-e4a10c80-1790-11e9-821b-d26a85715477.png)
