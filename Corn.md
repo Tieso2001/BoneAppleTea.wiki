@@ -1,27 +1,5 @@
 ![Corn](https://user-images.githubusercontent.com/40143664/51091894-58431980-1791-11e9-9865-171dbcfc0376.png)
-**Corn** is a new food item.
-![Corn](https://user-images.githubusercontent.com/40143664/51091894-58431980-1791-11e9-9865-171dbcfc0376.png)
-Corn can be grown by planting
-![Corn Kernels](https://user-images.githubusercontent.com/40143664/51123179-d5b36c00-181b-11e9-8b63-fa6128491562.png)
-[Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels)
-on farmland. A fully grown
-![Corn](https://user-images.githubusercontent.com/40143664/51091894-58431980-1791-11e9-9865-171dbcfc0376.png)
-Corn plant drops 1
-![Corn](https://user-images.githubusercontent.com/40143664/51091894-58431980-1791-11e9-9865-171dbcfc0376.png)
-Corn and 0-3
-![Corn Kernels](https://user-images.githubusercontent.com/40143664/51123179-d5b36c00-181b-11e9-8b63-fa6128491562.png)
-[Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels)
-. Eating
-![Corn](https://user-images.githubusercontent.com/40143664/51091894-58431980-1791-11e9-9865-171dbcfc0376.png)
-Corn will replenish 1.5 bars of food.
-![Corn](https://user-images.githubusercontent.com/40143664/51091894-58431980-1791-11e9-9865-171dbcfc0376.png)
-Corn can be used to craft 4
-![Corn Kernels](https://user-images.githubusercontent.com/40143664/51123179-d5b36c00-181b-11e9-8b63-fa6128491562.png)
-[Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels)
-or to get a
-![Corn on the Cob](https://user-images.githubusercontent.com/40143664/51124056-a867bd80-181d-11e9-9e3b-a5c026243d3b.png)
-[Corn on the Cob](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-on-the-Cob)
-by cooking it in a furnace.
+**Corn** is a new food item. Corn can be grown by planting [Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels) on farmland. A fully grown Corn plant drops 1 Corn and 0-3 [Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels). Eating Corn will replenish 1.5 bars of food. Corn can be used to craft 4 [Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels) or to get a [Corn on the Cob](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-on-the-Cob) by cooking it in a furnace.
 
 ***
 
