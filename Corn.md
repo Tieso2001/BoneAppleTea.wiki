@@ -1,4 +1,4 @@
-**Corn** is a new food item added by [Bone Apple Tea](https://minecraft.curseforge.com/projects/boneappletea). **Corn** can be grown by planting **Corn Kernels** on farmland. A fully grown **Corn** plant drops 1 **Corn** and 0-3 **Corn Kernels**. Eating **Corn** will replenish 1.5 bars of food. **Corn** can be crafted into 4 **Corn Kernels** or smelted into a **Corn on the Cob**.
+**Corn** is a new food item added by [Bone Apple Tea](https://minecraft.curseforge.com/projects/boneappletea). **Corn** can be grown by planting **Corn Kernels** on farmland. A fully grown **Corn** plant drops 1 **Corn** and 0-3 **Corn Kernels**. Eating **Corn** will replenish 1.5 bars of food. **Corn** can be used to craft 4 **Corn Kernels** or to get a **Corn on the Cob** by cooking it in a furnace.
 
 ***
 
