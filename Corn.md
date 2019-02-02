@@ -1,4 +1,5 @@
-![Corn](https://user-images.githubusercontent.com/40143664/51091894-58431980-1791-11e9-9865-171dbcfc0376.png)
+![Corn](https://user-images.githubusercontent.com/40143664/52165609-4b1ba980-2703-11e9-9be3-61148a9528d4.png)
+
 **Corn** is a new food item. Corn can be grown by planting [Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels) on farmland. A fully grown Corn plant drops 1 Corn and 0-3 [Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels). Eating Corn will replenish 1.5 bars of food. Corn can be used to craft 4 [Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels) or to get a [Corn on the Cob](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-on-the-Cob) by cooking it in a furnace.
 
 ***
