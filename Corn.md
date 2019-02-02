@@ -5,8 +5,8 @@
 
 ## Crafting
 ### [Corn Kernels](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-Kernels)
-![Crafting: Corn Kernels](https://user-images.githubusercontent.com/40143664/51091819-4a40c900-1790-11e9-9b84-171bfab19e51.png)
+![Crafting: Corn Kernels](https://user-images.githubusercontent.com/40143664/52165570-d9436000-2702-11e9-8469-3d426898f69b.png)
 
 ## Cooking
 ### [Corn on the Cob](https://github.com/Tieso2001/BoneAppleTea/wiki/Corn-on-the-Cob)
-![Smelting: Corn on the Cob](https://user-images.githubusercontent.com/40143664/51091871-e4a10c80-1790-11e9-821b-d26a85715477.png)
+![Smelting: Corn on the Cob](https://user-images.githubusercontent.com/40143664/52165580-fa0bb580-2702-11e9-93e8-0e971b0d9abd.png)
